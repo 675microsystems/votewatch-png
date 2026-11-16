@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F2438"><link rel="stylesheet" href="css/site.css"><title>Dashboard - VoteWatch PNG</title></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html">Vote<b>Watch</b> PNG</a><nav><span id="who"></span></nav><button class="btn ol" id="out">Sign out</button></div></header>
+<main class="wrap" style="padding:36px 20px"><h2 id="tn">Loading...</h2><p class="sub" id="st"></p><div id="app" hidden>
+<div class="kpis"><div class="card"><small>My votes</small><b id="k1">0</b></div><div class="card"><small>Total voted</small><b id="k2">0</b></div><div class="card"><small>Share</small><b id="k3">0%</b></div><div class="card"><small>Polling places</small><b id="k4">0</b></div></div>
+<div class="two"><div class="card"><h3>By province</h3><div class="sc"><table><thead><tr><th>Province</th><th>My votes</th><th>Total</th><th>Share</th><th></th></tr></thead><tbody id="tb"></tbody></table></div></div>
+<div><form class="card" id="f"><h3>Record a polling place</h3><label for="pv">Province</label><input class="in" id="pv" required><label for="pp">Polling place</label><input class="in" id="pp" required>
+<label for="mv">My votes</label><input class="in" id="mv" type="number" min="0" required><label for="tv">Total voted</label><input class="in" id="tv" type="number" min="0" required>
+<div style="margin-top:16px"><button class="btn nv">Submit</button></div><p class="msg" id="m"></p></form>
+<div class="card" id="cd" style="margin-top:18px" hidden><h3>Team code</h3><p>Give this to scrutineers: <b id="code"></b></p></div></div></div>
+<div class="card" style="margin-top:18px"><h3>Recent entries</h3><div class="sc"><table><thead><tr><th>Time</th><th>Province</th><th>Place</th><th>Mine</th><th>Total</th></tr></thead><tbody id="rc"></tbody></table></div></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="js/config.js"></script><script src="js/dashboard.js"></script></body></html>
